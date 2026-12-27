@@ -1,0 +1,4 @@
+name: SmpCore
+version: 1.0.0
+main: me.smp.core.Main
+api-version: '26.3'
